@@ -1,0 +1,172 @@
+{
+  "seed": 20261123,
+  "sample_count": 529,
+  "length_s": 66,
+  "travel_m": 226.47,
+  "interpolation_sample_hz": 8,
+  "clearance_probe_hz": 2,
+  "min_mesh_box_corner_ground_clearance_m": 10.058,
+  "min_heading_dot": 1.0,
+  "max_expected_position_error_m": 0.0,
+  "local_nozzle_blender_xyz_m": [
+    0.3930000066757202,
+    4.699999809265137,
+    -1.0499999523162842
+  ],
+  "rings": [
+    "MachRing_01",
+    "MachRing_02",
+    "MachRing_03",
+    "MachRing_04",
+    "MachRing_05"
+  ],
+  "ring_offsets_m": [
+    0.3,
+    1.1,
+    2.0,
+    2.95,
+    4.0
+  ],
+  "samples": [
+    {
+      "t": 0,
+      "frame": 1,
+      "position_unity_m": [
+        -11.676,
+        17.33,
+        -37.017
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 0.94
+    },
+    {
+      "t": 12,
+      "frame": 289,
+      "position_unity_m": [
+        16.743,
+        26.705,
+        -37.332
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 0.94
+    },
+    {
+      "t": 22,
+      "frame": 529,
+      "position_unity_m": [
+        25.976,
+        16.969,
+        17.539
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.03793
+    },
+    {
+      "t": 37,
+      "frame": 889,
+      "position_unity_m": [
+        -8.26,
+        17.977,
+        33.25
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.00739,
+      "ring_bounds_normalized": [
+        0.2225,
+        0.3481,
+        0.3958,
+        0.4861
+      ]
+    },
+    {
+      "t": 39.5,
+      "frame": 949,
+      "position_unity_m": [
+        -17.102,
+        19.687,
+        30.585
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.02681,
+      "ring_bounds_normalized": [
+        0.2893,
+        0.1377,
+        0.4435,
+        0.3775
+      ]
+    },
+    {
+      "t": 42,
+      "frame": 1009,
+      "position_unity_m": [
+        -24.39,
+        26.143,
+        27.034
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.00514,
+      "ring_bounds_normalized": [
+        0.3044,
+        0.1161,
+        0.4526,
+        0.364
+      ]
+    },
+    {
+      "t": 44.5,
+      "frame": 1069,
+      "position_unity_m": [
+        -28.129,
+        29.801,
+        23.063
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.00805,
+      "ring_bounds_normalized": [
+        0.291,
+        0.1341,
+        0.4445,
+        0.3752
+      ]
+    },
+    {
+      "t": 46.75,
+      "frame": 1123,
+      "position_unity_m": [
+        -29.014,
+        32.981,
+        17.85
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.01782,
+      "ring_bounds_normalized": [
+        0.2762,
+        0.1607,
+        0.435,
+        0.3904
+      ]
+    },
+    {
+      "t": 55,
+      "frame": 1321,
+      "position_unity_m": [
+        -22.337,
+        26.438,
+        -2.259
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.02926
+    },
+    {
+      "t": 65.75,
+      "frame": 1579,
+      "position_unity_m": [
+        6.895,
+        15.729,
+        5.766
+      ],
+      "nozzle_axis_opposes_bow_dot": 1.0,
+      "ring1_radius_scale": 1.01897
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "MaleCNS v1.0",
+  "credits": "FlyEM (HHMI Janelia), University of Cambridge, MRC Laboratory of Molecular Biology and Google Research",
+  "license": "CC BY 4.0",
+  "citation": "Berg S, Beckett IR, Costa M, et al. Sexual dimorphism in the complete Drosophila male central nervous system connectome. Cell. 2026;189(18):5504-5526.e15. doi:10.1016/j.cell.2026.08.015.",
+  "dataset_site": "https://male-cns.janelia.org/download/",
+  "neuron_count_full": 166700,
+  "edge_count_full": 25088107,
+  "edge_count_scope": "Nonzero weighted directed connections in the fly.ai computation graph.",
+  "neuron_count_layout": 6000,
+  "edge_count_layout": 60000,
+  "edge_count_drawn": 3072,
+  "visible_edge_sampling_seed": 411,
+  "layout_input": "01_graph/layout.json",
+  "node_axes": "Layout centered, rotated to preserve anatomical directions on shell side view, scaled by 2.45",
+  "anchor_blender_m": [
+    0.0,
+    0.5400000214576721,
+    0.17000000178813934
+  ],
+  "signal": "Offline fly.ai connectome LIF reproduction, synthesized visual stimulus, sampled at 10 Hz. Controls are artistic mappings of activity."
+}

@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "com.unity.postprocessing": "file:Vendor/com.unity.postprocessing-3.4.0.tgz",
+    "com.unity.inputsystem": "file:Vendor/com.unity.inputsystem-1.14.0.tgz",
+    "com.unity.xr.core-utils": "file:Vendor/com.unity.xr.core-utils-2.2.3.tgz",
+    "com.unity.xr.legacyinputhelpers": "file:Vendor/com.unity.xr.legacyinputhelpers-2.1.11.tgz",
+    "com.unity.xr.management": "file:Vendor/com.unity.xr.management-4.5.0.tgz",
+    "com.unity.xr.openxr": "file:Vendor/com.unity.xr.openxr-1.13.2.tgz",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.screencapture": "1.0.0",
+    "com.unity.modules.xr": "1.0.0"
+  }
+}

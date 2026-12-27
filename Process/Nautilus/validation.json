@@ -1,0 +1,59 @@
+{
+  "heading": "-Y",
+  "up": "+Z",
+  "hull_width_m": 5.35,
+  "eye_midpoint_y_m": -2.912,
+  "rest_pose_bounds_m": [
+    [
+      -2.675,
+      -7.252,
+      -4.014
+    ],
+    [
+      2.675,
+      9.593,
+      4.014
+    ]
+  ],
+  "mesh_count": 21,
+  "vertex_count": 98119,
+  "face_count": 106918,
+  "triangle_count": 124482,
+  "triangle_count_fbx": 112194,
+  "visible_neurons": 6000,
+  "visible_synapses": 3072,
+  "signal_samples": 120,
+  "arm_sample_angles_rad": [
+    [
+      1,
+      0.0,
+      -0.046,
+      -0.03
+    ],
+    [
+      76,
+      -0.1352,
+      -0.0325,
+      -0.2261
+    ],
+    [
+      151,
+      -0.1853,
+      -0.0,
+      -0.0257
+    ],
+    [
+      226,
+      -0.1549,
+      0.0325,
+      -0.2564
+    ],
+    [
+      360,
+      -0.0061,
+      -0.0454,
+      -0.03
+    ]
+  ],
+  "blender_version": "5.2.1 LTS"
+}

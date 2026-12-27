@@ -1,0 +1,41 @@
+﻿{
+    "seed":  20261123,
+    "integrationBins":  4096,
+    "checks":  [
+                   {
+                       "phase":  0,
+                       "sampleCount":  8192,
+                       "integral":  0.99999999999999789,
+                       "maxEmpiricalCdfErrorOnGrid":  0.007131645305092138,
+                       "maxInverseCdfResidual":  7.8257919033930534E-09
+                   },
+                   {
+                       "phase":  0.8,
+                       "sampleCount":  8192,
+                       "integral":  1.0000000000000029,
+                       "maxEmpiricalCdfErrorOnGrid":  0.009097518514857128,
+                       "maxInverseCdfResidual":  6.3739244993143984E-09
+                   },
+                   {
+                       "phase":  1.57,
+                       "sampleCount":  8192,
+                       "integral":  1.000000000000002,
+                       "maxEmpiricalCdfErrorOnGrid":  0.011677463509794928,
+                       "maxInverseCdfResidual":  1.6139526159975048E-08
+                   },
+                   {
+                       "phase":  2.4,
+                       "sampleCount":  8192,
+                       "integral":  0.99999999999999845,
+                       "maxEmpiricalCdfErrorOnGrid":  0.00868940716834432,
+                       "maxInverseCdfResidual":  2.6688070975389167E-08
+                   },
+                   {
+                       "phase":  3.14159265,
+                       "sampleCount":  8192,
+                       "integral":  0.99999999999999878,
+                       "maxEmpiricalCdfErrorOnGrid":  0.0084876589081469,
+                       "maxInverseCdfResidual":  3.046960017627498E-08
+                   }
+               ]
+}

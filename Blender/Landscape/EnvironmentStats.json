@@ -1,0 +1,38 @@
+{
+  "span_m": [
+    224,
+    224
+  ],
+  "triangles_including_instances": 438272,
+  "by_collection": {
+    "01 | River and terrain": 35388,
+    "02 | Weathered formations": 29232,
+    "03 | Vegetation": 240324,
+    "04 | Architecture": 18236,
+    "Nautilus_Rig": 115092
+  },
+  "landscape_triangles": 323180,
+  "counts": {
+    "karst_columns": 76,
+    "rock_variants": 12,
+    "vegetation_instances": {
+      "CloudPine": 102,
+      "MountainPine": 76,
+      "SilverShrub": 95,
+      "RibbonGrass": 125,
+      "CliffFern": 74,
+      "RockVine": 40
+    }
+  },
+  "PBR_texture_sets": 7,
+  "texture_size": [
+    512,
+    512
+  ],
+  "actor_position": [
+    -2.4000000953674316,
+    -8.800000190734863,
+    10.5
+  ],
+  "heightmap_description": "224m east-west and north-south; procedural constrained river valley"
+}

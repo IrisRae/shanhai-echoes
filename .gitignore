@@ -1,0 +1,29 @@
+# Unity generated files
+Unity/Library/
+Unity/Temp/
+Unity/Logs/
+Unity/obj/
+Unity/UserSettings/
+Unity/*.csproj
+Unity/*.sln
+*.pidb
+*.booproj
+*.svd
+*.user
+
+# Release-only binaries, videos, slides and archives (kept outside Git)
+release-assets/
+*.zip
+*.7z
+*.rar
+*.mp4
+*.pptx
+
+# Local toolchains, backups and caches
+Process/UnityToolchain/
+**/__pycache__/
+**/node_modules/
+~$*
+*.tmp
+Thumbs.db
+.DS_Store

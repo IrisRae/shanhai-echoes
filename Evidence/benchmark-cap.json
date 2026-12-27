@@ -1,0 +1,22 @@
+{
+    "graphicsDeviceName": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "startupToFirstSceneSeconds": 3.790557861328125,
+    "measuredSeconds": 95.02058410644531,
+    "meanFps": 59.987003326416019,
+    "worstFrameMs": 20.010000228881837,
+    "p95FrameMs": 16.670299530029298,
+    "percentFramesWithin16Point7Ms": 98.15789794921875,
+    "frames": 5700,
+    "width": 1920,
+    "height": 1080,
+    "vSyncCount": 0,
+    "targetFrameRate": 60,
+    "displayRefreshRate": 60.0,
+    "flightSeed": 20261123,
+    "randomTargets": 8,
+    "machRings": 5,
+    "minShipGroundClearance": 13.020620346069336,
+    "maxShipAbsX": 20.43284797668457,
+    "maxShipAbsZ": 52.319854736328128,
+    "allocatedMB": 137
+}

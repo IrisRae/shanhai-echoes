@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "samplingSeed": 411,
+  "sourceNeurons": 166700,
+  "sourceWeightedConnections": 25088107,
+  "sampledGraphNodes": 6000,
+  "sampledGraphEdges": 60000,
+  "verifiedDirectedEdges": 3072,
+  "verifiedEndpointPositions": 6144,
+  "maximumCoordinateErrorMetres": 5e-06,
+  "fbxNodeMesh": "Neural_Nodes",
+  "fbxNodeTetrahedra": 6000,
+  "runtimeEndpointsComparedToFbxCenters": 6144,
+  "maximumFbxCenterCoordinateErrorMetres": 5.029e-06,
+  "weightPrecision": "Signed fly.ai weights rounded to five decimals in 01_graph/graph.json.",
+  "positiveEdges": 1688,
+  "negativeEdges": 1384,
+  "zeroEdges": 0,
+  "minimumSignedWeight": -0.09125,
+  "maximumSignedWeight": 0.10005,
+  "minimumAbsoluteWeight": 0.00479,
+  "maximumAbsoluteWeight": 0.10005,
+  "sha256": {
+    "01_graph/graph.json": "cc8facc391035d1de6719f035a1e2672dfdf4b9850c5c0253ff4968253aeac37",
+    "01_graph/layout.json": "a409952b29a5fbe1596cdfe632ef06af142c24d46faac81103c5eab017476664",
+    "Unity/Assets/Resources/NeuralEdges.json": "856bd8cd8484a94d9c90a9084cf0704e8a91a772a5e610b4b70c5e0d037f2d8e",
+    "Unity/Assets/Art/Nautilus.fbx": "21be8ef82240d342bf05424f5dca73c8d3cf6c5080d484526417a048c79b6c04"
+  }
+}
