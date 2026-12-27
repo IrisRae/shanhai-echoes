@@ -28,7 +28,7 @@
 | `Process/Nautilus/` | 鹦鹉螺模型、验证数据与第三方许可/署名文件 |
 | `Evidence/` | 最终 smoke check 与 1080p 基准测试原始 JSON |
 | `docs/images/` | 8 张 1920 × 1080 最终场景截图 |
-| `release-assets/` | 本地暂存的构建包、视频、PPT、说明书等大文件；已被 Git 忽略 |
+| `release-assets/` | 本地暂存的构建包、视频、PPT、说明书等大文件；已被 Git 忽略，不上传至 Git 历史 |
 
 Unity 工程说明见 [Unity/README.md](Unity/README.md)。
 
@@ -37,6 +37,15 @@ Unity 工程说明见 [Unity/README.md](Unity/README.md)。
 ### Windows 构建
 
 从 [Releases](https://github.com/IrisRae/shanhai-echoes/releases/latest) 下载 `ShanhaiEchoes_v1.1.0_Windows.zip`，解压后运行 `ShanhaiEchoes.exe`。请保持 `ShanhaiEchoes_Data`、`UnityPlayer.dll`、`MonoBleedingEdge` 等文件与 EXE 在同一目录。
+
+同一个 Release 还包含：
+
+| 文件 | 内容 |
+|---|---|
+| `ShanhaiEchoes_DesignReport_v1.1.0.pdf` | 课程设计说明书 |
+| `ShanhaiEchoes_Defense_v1.1.0.pptx` | 答辩演示文稿 |
+| `ShanhaiEchoes_Walkthrough_96s.mp4` | 96 秒漫游演示 |
+| `SHA256SUMS.txt` | 发布文件 SHA-256 校验值 |
 
 常用操作：
 
